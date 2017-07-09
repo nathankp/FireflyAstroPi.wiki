@@ -1,0 +1,1 @@
+The purpose of this project is to use raspberry pi with SENSE hat to track optimal absolute humidity and control altitude of intake balloon. 
